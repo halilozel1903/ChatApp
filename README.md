@@ -21,4 +21,21 @@ The screenshot shows the demo mode, which runs without a Firebase project and an
          ".read": "auth != null",
          "$message": {
            ".write": "auth != null && !data.exists()",
-           ".validate": "newData.child('senderId').val()
+           ".validate": "newData.child('senderId').val() === auth.uid && newData.hasChildren(['senderName', 'text'])"
+         }
+       }
+     }
+   }
+   ```
+
+4. Put the downloaded `GoogleService-Info.plist` in the `ChatApp` folder. Git ignores it.
+
+## How it works
+
+- [`MessageStore.swift`](ChatApp/MessageStore.swift) says what the app needs from a store, and has the store for the demo mode.
+- [`FirebaseMessageStore.swift`](ChatApp/FirebaseMessageStore.swift) signs in, follows the last 100 messages and sends new ones.
+- [`Chat.swift`](ChatApp/Chat.swift) holds the state of the screen, and [`ChatView.swift`](ChatApp/ChatView.swift) shows it. Photos are scaled down and sent inside the message, so the app needs no Cloud Storage.
+
+## Build
+
+Open `ChatApp.xcodeproj` in Xcode 27 and run the app on iOS 17 or later. Xcode downloads Firebase with Swift Package Manager.
