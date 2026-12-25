@@ -4,7 +4,9 @@
 
 A group chat for iPhone and iPad with text messages and photos, written in Swift with SwiftUI and [Firebase Realtime Database](https://firebase.google.com/docs/database).
 
-<!-- shots -->
+| Demo mode |
+| :---: |
+| <img src="docs/screenshots/chat.png" width="220" alt="Demo mode"> |
 
 The screenshot shows the demo mode, which runs without a Firebase project and answers the first message itself.
 
