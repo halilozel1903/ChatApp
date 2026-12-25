@@ -3,400 +3,199 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 50;
+	objectVersion = 77;
 	objects = {
 
 /* Begin PBXBuildFile section */
-		9F71BDE7211B86B600D50F45 /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F71BDE6211B86B600D50F45 /* Constants.swift */; };
-		9FCA90B42118AE3E008C306B /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9FCA90B32118AE3E008C306B /* AppDelegate.swift */; };
-		9FCA90B62118AE3E008C306B /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9FCA90B52118AE3E008C306B /* ViewController.swift */; };
-		9FCA90B92118AE3E008C306B /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 9FCA90B72118AE3E008C306B /* Main.storyboard */; };
-		9FCA90BC2118AE3E008C306B /* ChatApp.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = 9FCA90BA2118AE3E008C306B /* ChatApp.xcdatamodeld */; };
-		9FCA90BE2118AE3E008C306B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 9FCA90BD2118AE3E008C306B /* Assets.xcassets */; };
-		9FCA90C12118AE3E008C306B /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 9FCA90BF2118AE3E008C306B /* LaunchScreen.storyboard */; };
-		9FCA90C92118AE8A008C306B /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 9FCA90C82118AE8A008C306B /* GoogleService-Info.plist */; };
-		C3A9986DFBD08617AD555604 /* Pods_ChatApp.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5FFFE953BC63A7EAAF34AA89 /* Pods_ChatApp.framework */; };
+		7C63A6C343AC0A613620EDB5 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = E1F8EE83B7DA06FE57592A67 /* FirebaseAuth */; };
+		2A47F11E80EB15DB6E14EB54 /* FirebaseDatabase in Frameworks */ = {isa = PBXBuildFile; productRef = E51612B8377E4F0430A398B9 /* FirebaseDatabase */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		56E8B441C25E72DD9A385A14 /* Pods-ChatApp.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ChatApp.release.xcconfig"; path = "Pods/Target Support Files/Pods-ChatApp/Pods-ChatApp.release.xcconfig"; sourceTree = "<group>"; };
-		5FFFE953BC63A7EAAF34AA89 /* Pods_ChatApp.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_ChatApp.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		9F71BDE6211B86B600D50F45 /* Constants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constants.swift; sourceTree = "<group>"; };
-		9FCA90B02118AE3E008C306B /* ChatApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ChatApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		9FCA90B32118AE3E008C306B /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
-		9FCA90B52118AE3E008C306B /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
-		9FCA90B82118AE3E008C306B /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
-		9FCA90BB2118AE3E008C306B /* ChatApp.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = ChatApp.xcdatamodel; sourceTree = "<group>"; };
-		9FCA90BD2118AE3E008C306B /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		9FCA90C02118AE3E008C306B /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
-		9FCA90C22118AE3E008C306B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		9FCA90C82118AE8A008C306B /* GoogleService-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
-		A40C542185135781ED36CFC1 /* Pods-ChatApp.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ChatApp.debug.xcconfig"; path = "Pods/Target Support Files/Pods-ChatApp/Pods-ChatApp.debug.xcconfig"; sourceTree = "<group>"; };
+		291088B1DC01133D012F278E /* ChatApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ChatApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		A20E31A2A830A7B4B19247EC /* ChatApp */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = ChatApp;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
 /* Begin PBXFrameworksBuildPhase section */
-		9FCA90AD2118AE3E008C306B /* Frameworks */ = {
+		1B739054E9CAF136F52F9C80 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				C3A9986DFBD08617AD555604 /* Pods_ChatApp.framework in Frameworks */,
+				7C63A6C343AC0A613620EDB5 /* FirebaseAuth in Frameworks */,
+				2A47F11E80EB15DB6E14EB54 /* FirebaseDatabase in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		7DED0661E9B570E3A2C1D5A8 /* Pods */ = {
+		833E4157ABB2442042EF4472 = {
 			isa = PBXGroup;
 			children = (
-				A40C542185135781ED36CFC1 /* Pods-ChatApp.debug.xcconfig */,
-				56E8B441C25E72DD9A385A14 /* Pods-ChatApp.release.xcconfig */,
-			);
-			name = Pods;
-			sourceTree = "<group>";
-		};
-		9FCA90A72118AE3E008C306B = {
-			isa = PBXGroup;
-			children = (
-				9FCA90B22118AE3E008C306B /* ChatApp */,
-				9FCA90B12118AE3E008C306B /* Products */,
-				7DED0661E9B570E3A2C1D5A8 /* Pods */,
-				D94829DB968D2059CE9F401D /* Frameworks */,
+				A20E31A2A830A7B4B19247EC /* ChatApp */,
+				ED00FE608D90BE3AEF26B650 /* Products */,
 			);
 			sourceTree = "<group>";
 		};
-		9FCA90B12118AE3E008C306B /* Products */ = {
+		ED00FE608D90BE3AEF26B650 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				9FCA90B02118AE3E008C306B /* ChatApp.app */,
+				291088B1DC01133D012F278E /* ChatApp.app */,
 			);
 			name = Products;
-			sourceTree = "<group>";
-		};
-		9FCA90B22118AE3E008C306B /* ChatApp */ = {
-			isa = PBXGroup;
-			children = (
-				9FCA90B32118AE3E008C306B /* AppDelegate.swift */,
-				9FCA90B52118AE3E008C306B /* ViewController.swift */,
-				9FCA90B72118AE3E008C306B /* Main.storyboard */,
-				9FCA90BD2118AE3E008C306B /* Assets.xcassets */,
-				9FCA90BF2118AE3E008C306B /* LaunchScreen.storyboard */,
-				9FCA90C22118AE3E008C306B /* Info.plist */,
-				9FCA90BA2118AE3E008C306B /* ChatApp.xcdatamodeld */,
-				9FCA90C82118AE8A008C306B /* GoogleService-Info.plist */,
-				9F71BDE6211B86B600D50F45 /* Constants.swift */,
-			);
-			path = ChatApp;
-			sourceTree = "<group>";
-		};
-		D94829DB968D2059CE9F401D /* Frameworks */ = {
-			isa = PBXGroup;
-			children = (
-				5FFFE953BC63A7EAAF34AA89 /* Pods_ChatApp.framework */,
-			);
-			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		9FCA90AF2118AE3E008C306B /* ChatApp */ = {
+		2041B39F99D45842B50BF3E9 /* ChatApp */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 9FCA90C52118AE3E008C306B /* Build configuration list for PBXNativeTarget "ChatApp" */;
+			buildConfigurationList = 67B2ED1ED7BE257A09623550 /* Build configuration list for PBXNativeTarget "ChatApp" */;
 			buildPhases = (
-				94AD6BBA33D9465DDC410982 /* [CP] Check Pods Manifest.lock */,
-				9FCA90AC2118AE3E008C306B /* Sources */,
-				9FCA90AD2118AE3E008C306B /* Frameworks */,
-				9FCA90AE2118AE3E008C306B /* Resources */,
-				92B31DF8CDBE35B758036526 /* [CP] Embed Pods Frameworks */,
+				7CD65483CD8A9BD6CDE37BB3 /* Sources */,
+				1B739054E9CAF136F52F9C80 /* Frameworks */,
+				025E35C4ACB648170FC0F79A /* Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
+			fileSystemSynchronizedGroups = (
+				A20E31A2A830A7B4B19247EC /* ChatApp */,
+			);
 			name = ChatApp;
+			packageProductDependencies = (
+				E1F8EE83B7DA06FE57592A67 /* FirebaseAuth */,
+				E51612B8377E4F0430A398B9 /* FirebaseDatabase */,
+			);
 			productName = ChatApp;
-			productReference = 9FCA90B02118AE3E008C306B /* ChatApp.app */;
+			productReference = 291088B1DC01133D012F278E /* ChatApp.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		9FCA90A82118AE3E008C306B /* Project object */ = {
+		CBD96E82EA2091AE21BF5781 /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
-				LastSwiftUpdateCheck = 0940;
-				LastUpgradeCheck = 0940;
-				ORGANIZATIONNAME = "Halil Özel";
-				TargetAttributes = {
-					9FCA90AF2118AE3E008C306B = {
-						CreatedOnToolsVersion = 9.4.1;
-					};
-				};
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2700;
+				LastUpgradeCheck = 2700;
 			};
-			buildConfigurationList = 9FCA90AB2118AE3E008C306B /* Build configuration list for PBXProject "ChatApp" */;
-			compatibilityVersion = "Xcode 9.3";
+			buildConfigurationList = BF87944D2265577BE677BA09 /* Build configuration list for PBXProject "ChatApp" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
 				en,
 				Base,
 			);
-			mainGroup = 9FCA90A72118AE3E008C306B;
-			productRefGroup = 9FCA90B12118AE3E008C306B /* Products */;
+			mainGroup = 833E4157ABB2442042EF4472;
+			packageReferences = (
+				194B86B67792FBA8FCB2F0B8 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = ED00FE608D90BE3AEF26B650 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				9FCA90AF2118AE3E008C306B /* ChatApp */,
+				2041B39F99D45842B50BF3E9 /* ChatApp */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		9FCA90AE2118AE3E008C306B /* Resources */ = {
+		025E35C4ACB648170FC0F79A /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				9FCA90C12118AE3E008C306B /* LaunchScreen.storyboard in Resources */,
-				9FCA90C92118AE8A008C306B /* GoogleService-Info.plist in Resources */,
-				9FCA90BE2118AE3E008C306B /* Assets.xcassets in Resources */,
-				9FCA90B92118AE3E008C306B /* Main.storyboard in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
 
-/* Begin PBXShellScriptBuildPhase section */
-		92B31DF8CDBE35B758036526 /* [CP] Embed Pods Frameworks */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputPaths = (
-				"${SRCROOT}/Pods/Target Support Files/Pods-ChatApp/Pods-ChatApp-frameworks.sh",
-				"${BUILT_PRODUCTS_DIR}/GTMSessionFetcher/GTMSessionFetcher.framework",
-				"${BUILT_PRODUCTS_DIR}/GoogleToolboxForMac/GoogleToolboxForMac.framework",
-				"${BUILT_PRODUCTS_DIR}/JSQMessagesViewController/JSQMessagesViewController.framework",
-				"${BUILT_PRODUCTS_DIR}/JSQSystemSoundPlayer/JSQSystemSoundPlayer.framework",
-				"${BUILT_PRODUCTS_DIR}/leveldb-library/leveldb.framework",
-				"${BUILT_PRODUCTS_DIR}/nanopb/nanopb.framework",
-			);
-			name = "[CP] Embed Pods Frameworks";
-			outputPaths = (
-				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/GTMSessionFetcher.framework",
-				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/GoogleToolboxForMac.framework",
-				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/JSQMessagesViewController.framework",
-				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/JSQSystemSoundPlayer.framework",
-				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/leveldb.framework",
-				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/nanopb.framework",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${SRCROOT}/Pods/Target Support Files/Pods-ChatApp/Pods-ChatApp-frameworks.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-		94AD6BBA33D9465DDC410982 /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-ChatApp-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
-/* End PBXShellScriptBuildPhase section */
-
 /* Begin PBXSourcesBuildPhase section */
-		9FCA90AC2118AE3E008C306B /* Sources */ = {
+		7CD65483CD8A9BD6CDE37BB3 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				9FCA90BC2118AE3E008C306B /* ChatApp.xcdatamodeld in Sources */,
-				9FCA90B62118AE3E008C306B /* ViewController.swift in Sources */,
-				9FCA90B42118AE3E008C306B /* AppDelegate.swift in Sources */,
-				9F71BDE7211B86B600D50F45 /* Constants.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
-/* Begin PBXVariantGroup section */
-		9FCA90B72118AE3E008C306B /* Main.storyboard */ = {
-			isa = PBXVariantGroup;
-			children = (
-				9FCA90B82118AE3E008C306B /* Base */,
-			);
-			name = Main.storyboard;
-			sourceTree = "<group>";
-		};
-		9FCA90BF2118AE3E008C306B /* LaunchScreen.storyboard */ = {
-			isa = PBXVariantGroup;
-			children = (
-				9FCA90C02118AE3E008C306B /* Base */,
-			);
-			name = LaunchScreen.storyboard;
-			sourceTree = "<group>";
-		};
-/* End PBXVariantGroup section */
-
 /* Begin XCBuildConfiguration section */
-		9FCA90C32118AE3E008C306B /* Debug */ = {
+		7606AAEFC29EDEC2460EE2A7 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
-				CLANG_ANALYZER_NONNULL = YES;
-				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
-				CLANG_CXX_LIBRARY = "libc++";
 				CLANG_ENABLE_MODULES = YES;
-				CLANG_ENABLE_OBJC_ARC = YES;
-				CLANG_ENABLE_OBJC_WEAK = YES;
-				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
-				CLANG_WARN_BOOL_CONVERSION = YES;
-				CLANG_WARN_COMMA = YES;
-				CLANG_WARN_CONSTANT_CONVERSION = YES;
-				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
-				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
-				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
-				CLANG_WARN_EMPTY_BODY = YES;
-				CLANG_WARN_ENUM_CONVERSION = YES;
-				CLANG_WARN_INFINITE_RECURSION = YES;
-				CLANG_WARN_INT_CONVERSION = YES;
-				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
-				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
-				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
-				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
-				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
-				CLANG_WARN_STRICT_PROTOTYPES = YES;
-				CLANG_WARN_SUSPICIOUS_MOVE = YES;
-				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
-				CLANG_WARN_UNREACHABLE_CODE = YES;
-				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
-				CODE_SIGN_IDENTITY = "iPhone Developer";
-				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = dwarf;
-				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
-				GCC_C_LANGUAGE_STANDARD = gnu11;
-				GCC_DYNAMIC_NO_PIC = NO;
-				GCC_NO_COMMON_BLOCKS = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				GCC_OPTIMIZATION_LEVEL = 0;
-				GCC_PREPROCESSOR_DEFINITIONS = (
-					"DEBUG=1",
-					"$(inherited)",
-				);
-				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
-				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
-				GCC_WARN_UNDECLARED_SELECTOR = YES;
-				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
-				GCC_WARN_UNUSED_FUNCTION = YES;
-				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 11.4;
-				MTL_ENABLE_DEBUG_INFO = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
 			};
 			name = Debug;
 		};
-		9FCA90C42118AE3E008C306B /* Release */ = {
+		1A1D1F9719D2EA5F9C527B54 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
-				CLANG_ANALYZER_NONNULL = YES;
-				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
-				CLANG_CXX_LIBRARY = "libc++";
 				CLANG_ENABLE_MODULES = YES;
-				CLANG_ENABLE_OBJC_ARC = YES;
-				CLANG_ENABLE_OBJC_WEAK = YES;
-				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
-				CLANG_WARN_BOOL_CONVERSION = YES;
-				CLANG_WARN_COMMA = YES;
-				CLANG_WARN_CONSTANT_CONVERSION = YES;
-				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
-				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
-				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
-				CLANG_WARN_EMPTY_BODY = YES;
-				CLANG_WARN_ENUM_CONVERSION = YES;
-				CLANG_WARN_INFINITE_RECURSION = YES;
-				CLANG_WARN_INT_CONVERSION = YES;
-				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
-				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
-				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
-				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
-				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
-				CLANG_WARN_STRICT_PROTOTYPES = YES;
-				CLANG_WARN_SUSPICIOUS_MOVE = YES;
-				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
-				CLANG_WARN_UNREACHABLE_CODE = YES;
-				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
-				CODE_SIGN_IDENTITY = "iPhone Developer";
-				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
-				ENABLE_NS_ASSERTIONS = NO;
-				ENABLE_STRICT_OBJC_MSGSEND = YES;
-				GCC_C_LANGUAGE_STANDARD = gnu11;
-				GCC_NO_COMMON_BLOCKS = YES;
-				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
-				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
-				GCC_WARN_UNDECLARED_SELECTOR = YES;
-				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
-				GCC_WARN_UNUSED_FUNCTION = YES;
-				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 11.4;
-				MTL_ENABLE_DEBUG_INFO = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				SDKROOT = iphoneos;
 				SWIFT_COMPILATION_MODE = wholemodule;
-				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
 				VALIDATE_PRODUCT = YES;
 			};
 			name = Release;
 		};
-		9FCA90C62118AE3E008C306B /* Debug */ = {
+		F14D831DB829D00EC9D6D19B /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = A40C542185135781ED36CFC1 /* Pods-ChatApp.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = 8Q29ZWM92L;
-				INFOPLIST_FILE = ChatApp/Info.plist;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.halil.ozel.ChatApp;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_VERSION = 4.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
 		};
-		9FCA90C72118AE3E008C306B /* Release */ = {
+		70E1BE41A96C01B81E9CDBC5 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 56E8B441C25E72DD9A385A14 /* Pods-ChatApp.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = 8Q29ZWM92L;
-				INFOPLIST_FILE = ChatApp/Info.plist;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.halil.ozel.ChatApp;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_VERSION = 4.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Release;
@@ -404,38 +203,49 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		9FCA90AB2118AE3E008C306B /* Build configuration list for PBXProject "ChatApp" */ = {
+		BF87944D2265577BE677BA09 /* Build configuration list for PBXProject "ChatApp" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				9FCA90C32118AE3E008C306B /* Debug */,
-				9FCA90C42118AE3E008C306B /* Release */,
+				7606AAEFC29EDEC2460EE2A7 /* Debug */,
+				1A1D1F9719D2EA5F9C527B54 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		9FCA90C52118AE3E008C306B /* Build configuration list for PBXNativeTarget "ChatApp" */ = {
+		67B2ED1ED7BE257A09623550 /* Build configuration list for PBXNativeTarget "ChatApp" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				9FCA90C62118AE3E008C306B /* Debug */,
-				9FCA90C72118AE3E008C306B /* Release */,
+				F14D831DB829D00EC9D6D19B /* Debug */,
+				70E1BE41A96C01B81E9CDBC5 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
 
-/* Begin XCVersionGroup section */
-		9FCA90BA2118AE3E008C306B /* ChatApp.xcdatamodeld */ = {
-			isa = XCVersionGroup;
-			children = (
-				9FCA90BB2118AE3E008C306B /* ChatApp.xcdatamodel */,
-			);
-			currentVersion = 9FCA90BB2118AE3E008C306B /* ChatApp.xcdatamodel */;
-			path = ChatApp.xcdatamodeld;
-			sourceTree = "<group>";
-			versionGroupType = wrapper.xcdatamodel;
+/* Begin XCRemoteSwiftPackageReference section */
+		194B86B67792FBA8FCB2F0B8 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 13.3.0;
+			};
 		};
-/* End XCVersionGroup section */
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		E1F8EE83B7DA06FE57592A67 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 194B86B67792FBA8FCB2F0B8 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		E51612B8377E4F0430A398B9 /* FirebaseDatabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 194B86B67792FBA8FCB2F0B8 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseDatabase;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
-	rootObject = 9FCA90A82118AE3E008C306B /* Project object */;
+	rootObject = CBD96E82EA2091AE21BF5781 /* Project object */;
 }
